@@ -174,7 +174,7 @@ while True:
         print("Exiting program....")
         break
     else:
-        print("Invaalid choice.Try again")
+        print("Invalid choice.Try again")
         
     
         
